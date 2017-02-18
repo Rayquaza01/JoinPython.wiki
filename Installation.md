@@ -1,25 +1,14 @@
 Get your Join API key from [Join's web client](https://joinjoaomgcd.appspot.com/) and enter it when requested.
-#Windows Installation
-Requires [Git for Windows](https://git-for-windows.github.io/) and [Python 3.x](https://www.python.org/downloads/)
-##Main Setup
-Open Command Prompt as administrator and run these commands:
+
+Windows installation requires [Git for Windows](https://git-for-windows.github.io/) and [Python 3.x](https://www.python.org/downloads/)
+#Main Setup
+Open a Command Prompt/terminal and run these commands:
 ```
-cd %userprofile%
 git clone https://github.com/Rayquaza01/JoinPython
 cd JoinPython
-joinsetup.py --devices
-powershell ./addtopath.ps1
+joinsetup.py -d
 ```
-Omit the last command if you do not want to add the file to your path or if you want to do it manually
-#Linux Installation
-Only tested on Bash on Ubuntu on Windows
-##Main Setup
-Open a terminal and run the following commands:
-```
-cd ~
-git clone https://github.com/Rayquaza01/JoinPython
-cd JoinPython
-joinsetup.py --devices
-echo "export PATH=$PWD:$PATH" >> ~/.bashrc
-```
-Omit the last command if you do not want to add the file to your path or if you want to do it manually.
+##Add to path [Windows]
+To add the file to your system's path, either do it manually from the control panel, or run `[Environment]::SetEnvironmentVariable( "Path", $env:Path + ";" + (Get-Location).path, [System.EnvironmentVariableTarget]::Machine )` in an administrator Powershell from the JoinPython working directory.
+##Add to path [Linux]
+To add the file to your system's path, add the current path to your `~/.bashrc`, or you can add this line by running `echo "export PATH=$PWD:$PATH" >> ~/.bashrc` from the JoinPython working directory.
