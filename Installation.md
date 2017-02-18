@@ -19,8 +19,6 @@ Open a terminal and run the following commands:
 cd ~
 git clone https://github.com/Rayquaza01/JoinPython
 cd JoinPython
-chmod -x join.py
-chmod -x joinsetup.py
 joinsetup.py --devices
 echo "export PATH=$PWD:$PATH" >> ~/.bashrc
 ```
