@@ -1,3 +1,5 @@
+**This page is now outdated. It can be installed using pip by running `pip install joinpython` and then running `join.py --setup` and providing your API key when requested.**
+
 Get your Join API key from [Join's web client](https://joinjoaomgcd.appspot.com/) and enter it when requested.
 
 Windows installation requires [Git for Windows](https://git-for-windows.github.io/) and [Python 3.x](https://www.python.org/downloads/)
